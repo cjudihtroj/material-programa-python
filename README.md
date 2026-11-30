@@ -1,4 +1,4 @@
-# Material – Programa Python (UTEC Posgrado)
+# Material – Programa Python
 
 Notebooks y datasets del Módulo 3 del programa de Python de UTEC Posgrado.
 
